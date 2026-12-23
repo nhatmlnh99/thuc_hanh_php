@@ -3,7 +3,7 @@
 Form **Báo hỏng thiết bị** (liên quan đến đề tài "Hệ thống quản lý phòng thực hành và thiết bị").
 
 ## Cách chạy
-Chép thư mục `buoi03` vào `C:\xampp\htdocs\`, bật Apache, mở http://localhost/buoi03/form.php
+Mở http://localhost/buoi03/form.php
 
 ## Đã thực hiện
 - Kiểm tra dữ liệu phía server cho 7 trường (`validation.php`)
