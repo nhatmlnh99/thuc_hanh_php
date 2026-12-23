@@ -1,11 +1,9 @@
 <?php
-// Hàm dùng chung: chuẩn hóa, kiểm tra hợp lệ và mã hóa đầu ra (chống XSS)
 
 function e($s): string {
     return htmlspecialchars((string)$s, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
 }
 
-// Chuẩn hóa: bỏ ký tự điều khiển, cắt khoảng trắng đầu/cuối, gộp khoảng trắng thừa
 function chuan_hoa(string $s, bool $nhieuDong = false): string {
     $s = preg_replace('/[\x00-\x08\x0B\x0C\x0E-\x1F\x7F]/', '', $s) ?? '';
     $s = trim($s);
